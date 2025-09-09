@@ -22618,6 +22618,11 @@
     githubId = 766350;
     name = "Richard Zetterberg";
   };
+  rzgabriel = {
+    name = "Gabriel Rodriguez";
+    github = "rzgabriel";
+    githubId = 74112323;
+  };
   S0AndS0 = {
     name = "S0AndS0";
     email = "S0AndS0@digital-mercenaries.com";
